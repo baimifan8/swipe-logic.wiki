@@ -1,4 +1,3 @@
-Welcome to the swipe-logic wiki!
 # Swipe Logic
 
 Type what you're buying, and it tells you which credit card in *your own wallet*
